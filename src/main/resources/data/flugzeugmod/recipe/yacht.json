@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "WEW",
+    "BBB"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "W": "minecraft:white_wool",
+    "E": "flugzeugmod:engine",
+    "B": "minecraft:quartz_block"
+  },
+  "result": {
+    "id": "flugzeugmod:yacht",
+    "count": 1
+  }
+}

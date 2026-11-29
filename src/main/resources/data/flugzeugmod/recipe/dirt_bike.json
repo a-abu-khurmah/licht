@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  I",
+    "IEI",
+    "T T"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "E": "flugzeugmod:engine",
+    "T": "flugzeugmod:tire"
+  },
+  "result": {
+    "id": "flugzeugmod:dirt_bike",
+    "count": 1
+  }
+}

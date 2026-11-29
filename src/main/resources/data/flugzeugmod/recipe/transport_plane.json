@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BGB",
+    "EBE",
+    "BCB"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "B": "minecraft:iron_block",
+    "E": "flugzeugmod:engine",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "flugzeugmod:transport_plane",
+    "count": 1
+  }
+}

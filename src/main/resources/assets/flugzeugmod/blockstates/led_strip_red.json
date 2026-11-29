@@ -1,0 +1,108 @@
+{
+ "variants": {
+  "facing=up,lit=false,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red_off"
+  },
+  "facing=up,lit=false,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_off_rotated"
+  },
+  "facing=up,lit=true,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red"
+  },
+  "facing=up,lit=true,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_rotated"
+  },
+  "facing=down,lit=false,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red_off",
+   "x": 180
+  },
+  "facing=down,lit=false,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_off_rotated",
+   "x": 180
+  },
+  "facing=down,lit=true,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red",
+   "x": 180
+  },
+  "facing=down,lit=true,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_rotated",
+   "x": 180
+  },
+  "facing=north,lit=false,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red_off",
+   "x": 90
+  },
+  "facing=north,lit=false,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_off_rotated",
+   "x": 90
+  },
+  "facing=north,lit=true,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red",
+   "x": 90
+  },
+  "facing=north,lit=true,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_rotated",
+   "x": 90
+  },
+  "facing=south,lit=false,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red_off",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,lit=false,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_off_rotated",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,lit=true,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,lit=true,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_rotated",
+   "x": 90,
+   "y": 180
+  },
+  "facing=east,lit=false,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red_off",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,lit=false,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_off_rotated",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,lit=true,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,lit=true,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_rotated",
+   "x": 90,
+   "y": 90
+  },
+  "facing=west,lit=false,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red_off",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,lit=false,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_off_rotated",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,lit=true,rotated=false": {
+   "model": "flugzeugmod:block/led_strip/red",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,lit=true,rotated=true": {
+   "model": "flugzeugmod:block/led_strip/red_rotated",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

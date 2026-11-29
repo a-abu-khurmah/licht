@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "flugzeugmod",
+  "version": "${version}",
+  "name": "Flugzeug- & Auto-Mod",
+  "description": "Fliegbare Flugzeuge (Sportflugzeug, Düsenjet, Transportflugzeug) und fahrbare Autos (Sportwagen, Geländewagen) – mit Treibstoff, Schaden, HUD und Motorsound.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "icon": "assets/flugzeugmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.flugzeugmod.FlugzeugMod"],
+    "client": ["de.flugzeugmod.client.FlugzeugModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

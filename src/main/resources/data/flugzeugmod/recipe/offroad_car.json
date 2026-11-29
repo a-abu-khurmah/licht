@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "IEI",
+    "TCT"
+  ],
+  "key": {
+    "I": "minecraft:iron_block",
+    "G": "minecraft:glass_pane",
+    "E": "flugzeugmod:engine",
+    "C": "minecraft:chest",
+    "T": "flugzeugmod:tire"
+  },
+  "result": {
+    "id": "flugzeugmod:offroad_car",
+    "count": 1
+  }
+}

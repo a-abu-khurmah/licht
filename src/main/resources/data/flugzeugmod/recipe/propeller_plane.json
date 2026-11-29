@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "WIW",
+    " I "
+  ],
+  "key": {
+    "E": "flugzeugmod:engine",
+    "I": "minecraft:iron_ingot",
+    "W": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "flugzeugmod:propeller_plane",
+    "count": 1
+  }
+}

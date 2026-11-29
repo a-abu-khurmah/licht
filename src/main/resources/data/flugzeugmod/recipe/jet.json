@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "BEB",
+    "BEB"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "B": "minecraft:iron_block",
+    "E": "flugzeugmod:engine"
+  },
+  "result": {
+    "id": "flugzeugmod:jet",
+    "count": 1
+  }
+}

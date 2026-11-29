@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "flugzeugmod:item/led_strip_magenta"
+  }
+}

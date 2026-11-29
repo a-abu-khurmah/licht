@@ -1,0 +1,484 @@
+{
+ "variants": {
+  "channel=0,facing=north,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c0_0_0"
+  },
+  "channel=0,facing=north,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c0_0_1"
+  },
+  "channel=0,facing=north,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c0_1_0"
+  },
+  "channel=0,facing=north,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c0_1_1"
+  },
+  "channel=0,facing=north,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c0_2_0"
+  },
+  "channel=0,facing=north,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c0_2_1"
+  },
+  "channel=0,facing=north,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c0_3_0"
+  },
+  "channel=0,facing=north,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c0_3_1"
+  },
+  "channel=0,facing=east,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c0_0_0",
+   "y": 90
+  },
+  "channel=0,facing=east,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c0_0_1",
+   "y": 90
+  },
+  "channel=0,facing=east,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c0_1_0",
+   "y": 90
+  },
+  "channel=0,facing=east,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c0_1_1",
+   "y": 90
+  },
+  "channel=0,facing=east,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c0_2_0",
+   "y": 90
+  },
+  "channel=0,facing=east,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c0_2_1",
+   "y": 90
+  },
+  "channel=0,facing=east,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c0_3_0",
+   "y": 90
+  },
+  "channel=0,facing=east,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c0_3_1",
+   "y": 90
+  },
+  "channel=0,facing=south,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c0_0_0",
+   "y": 180
+  },
+  "channel=0,facing=south,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c0_0_1",
+   "y": 180
+  },
+  "channel=0,facing=south,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c0_1_0",
+   "y": 180
+  },
+  "channel=0,facing=south,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c0_1_1",
+   "y": 180
+  },
+  "channel=0,facing=south,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c0_2_0",
+   "y": 180
+  },
+  "channel=0,facing=south,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c0_2_1",
+   "y": 180
+  },
+  "channel=0,facing=south,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c0_3_0",
+   "y": 180
+  },
+  "channel=0,facing=south,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c0_3_1",
+   "y": 180
+  },
+  "channel=0,facing=west,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c0_0_0",
+   "y": 270
+  },
+  "channel=0,facing=west,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c0_0_1",
+   "y": 270
+  },
+  "channel=0,facing=west,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c0_1_0",
+   "y": 270
+  },
+  "channel=0,facing=west,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c0_1_1",
+   "y": 270
+  },
+  "channel=0,facing=west,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c0_2_0",
+   "y": 270
+  },
+  "channel=0,facing=west,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c0_2_1",
+   "y": 270
+  },
+  "channel=0,facing=west,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c0_3_0",
+   "y": 270
+  },
+  "channel=0,facing=west,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c0_3_1",
+   "y": 270
+  },
+  "channel=1,facing=north,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c1_0_0"
+  },
+  "channel=1,facing=north,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c1_0_1"
+  },
+  "channel=1,facing=north,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c1_1_0"
+  },
+  "channel=1,facing=north,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c1_1_1"
+  },
+  "channel=1,facing=north,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c1_2_0"
+  },
+  "channel=1,facing=north,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c1_2_1"
+  },
+  "channel=1,facing=north,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c1_3_0"
+  },
+  "channel=1,facing=north,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c1_3_1"
+  },
+  "channel=1,facing=east,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c1_0_0",
+   "y": 90
+  },
+  "channel=1,facing=east,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c1_0_1",
+   "y": 90
+  },
+  "channel=1,facing=east,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c1_1_0",
+   "y": 90
+  },
+  "channel=1,facing=east,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c1_1_1",
+   "y": 90
+  },
+  "channel=1,facing=east,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c1_2_0",
+   "y": 90
+  },
+  "channel=1,facing=east,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c1_2_1",
+   "y": 90
+  },
+  "channel=1,facing=east,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c1_3_0",
+   "y": 90
+  },
+  "channel=1,facing=east,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c1_3_1",
+   "y": 90
+  },
+  "channel=1,facing=south,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c1_0_0",
+   "y": 180
+  },
+  "channel=1,facing=south,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c1_0_1",
+   "y": 180
+  },
+  "channel=1,facing=south,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c1_1_0",
+   "y": 180
+  },
+  "channel=1,facing=south,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c1_1_1",
+   "y": 180
+  },
+  "channel=1,facing=south,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c1_2_0",
+   "y": 180
+  },
+  "channel=1,facing=south,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c1_2_1",
+   "y": 180
+  },
+  "channel=1,facing=south,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c1_3_0",
+   "y": 180
+  },
+  "channel=1,facing=south,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c1_3_1",
+   "y": 180
+  },
+  "channel=1,facing=west,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c1_0_0",
+   "y": 270
+  },
+  "channel=1,facing=west,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c1_0_1",
+   "y": 270
+  },
+  "channel=1,facing=west,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c1_1_0",
+   "y": 270
+  },
+  "channel=1,facing=west,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c1_1_1",
+   "y": 270
+  },
+  "channel=1,facing=west,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c1_2_0",
+   "y": 270
+  },
+  "channel=1,facing=west,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c1_2_1",
+   "y": 270
+  },
+  "channel=1,facing=west,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c1_3_0",
+   "y": 270
+  },
+  "channel=1,facing=west,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c1_3_1",
+   "y": 270
+  },
+  "channel=2,facing=north,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c2_0_0"
+  },
+  "channel=2,facing=north,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c2_0_1"
+  },
+  "channel=2,facing=north,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c2_1_0"
+  },
+  "channel=2,facing=north,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c2_1_1"
+  },
+  "channel=2,facing=north,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c2_2_0"
+  },
+  "channel=2,facing=north,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c2_2_1"
+  },
+  "channel=2,facing=north,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c2_3_0"
+  },
+  "channel=2,facing=north,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c2_3_1"
+  },
+  "channel=2,facing=east,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c2_0_0",
+   "y": 90
+  },
+  "channel=2,facing=east,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c2_0_1",
+   "y": 90
+  },
+  "channel=2,facing=east,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c2_1_0",
+   "y": 90
+  },
+  "channel=2,facing=east,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c2_1_1",
+   "y": 90
+  },
+  "channel=2,facing=east,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c2_2_0",
+   "y": 90
+  },
+  "channel=2,facing=east,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c2_2_1",
+   "y": 90
+  },
+  "channel=2,facing=east,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c2_3_0",
+   "y": 90
+  },
+  "channel=2,facing=east,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c2_3_1",
+   "y": 90
+  },
+  "channel=2,facing=south,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c2_0_0",
+   "y": 180
+  },
+  "channel=2,facing=south,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c2_0_1",
+   "y": 180
+  },
+  "channel=2,facing=south,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c2_1_0",
+   "y": 180
+  },
+  "channel=2,facing=south,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c2_1_1",
+   "y": 180
+  },
+  "channel=2,facing=south,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c2_2_0",
+   "y": 180
+  },
+  "channel=2,facing=south,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c2_2_1",
+   "y": 180
+  },
+  "channel=2,facing=south,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c2_3_0",
+   "y": 180
+  },
+  "channel=2,facing=south,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c2_3_1",
+   "y": 180
+  },
+  "channel=2,facing=west,px=0,py=0": {
+   "model": "flugzeugmod:block/led/c2_0_0",
+   "y": 270
+  },
+  "channel=2,facing=west,px=0,py=1": {
+   "model": "flugzeugmod:block/led/c2_0_1",
+   "y": 270
+  },
+  "channel=2,facing=west,px=1,py=0": {
+   "model": "flugzeugmod:block/led/c2_1_0",
+   "y": 270
+  },
+  "channel=2,facing=west,px=1,py=1": {
+   "model": "flugzeugmod:block/led/c2_1_1",
+   "y": 270
+  },
+  "channel=2,facing=west,px=2,py=0": {
+   "model": "flugzeugmod:block/led/c2_2_0",
+   "y": 270
+  },
+  "channel=2,facing=west,px=2,py=1": {
+   "model": "flugzeugmod:block/led/c2_2_1",
+   "y": 270
+  },
+  "channel=2,facing=west,px=3,py=0": {
+   "model": "flugzeugmod:block/led/c2_3_0",
+   "y": 270
+  },
+  "channel=2,facing=west,px=3,py=1": {
+   "model": "flugzeugmod:block/led/c2_3_1",
+   "y": 270
+  },
+  "channel=3,facing=north,px=0,py=0": {
+   "model": "flugzeugmod:block/led/off"
+  },
+  "channel=3,facing=north,px=0,py=1": {
+   "model": "flugzeugmod:block/led/off"
+  },
+  "channel=3,facing=north,px=1,py=0": {
+   "model": "flugzeugmod:block/led/off"
+  },
+  "channel=3,facing=north,px=1,py=1": {
+   "model": "flugzeugmod:block/led/off"
+  },
+  "channel=3,facing=north,px=2,py=0": {
+   "model": "flugzeugmod:block/led/off"
+  },
+  "channel=3,facing=north,px=2,py=1": {
+   "model": "flugzeugmod:block/led/off"
+  },
+  "channel=3,facing=north,px=3,py=0": {
+   "model": "flugzeugmod:block/led/off"
+  },
+  "channel=3,facing=north,px=3,py=1": {
+   "model": "flugzeugmod:block/led/off"
+  },
+  "channel=3,facing=east,px=0,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 90
+  },
+  "channel=3,facing=east,px=0,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 90
+  },
+  "channel=3,facing=east,px=1,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 90
+  },
+  "channel=3,facing=east,px=1,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 90
+  },
+  "channel=3,facing=east,px=2,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 90
+  },
+  "channel=3,facing=east,px=2,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 90
+  },
+  "channel=3,facing=east,px=3,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 90
+  },
+  "channel=3,facing=east,px=3,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 90
+  },
+  "channel=3,facing=south,px=0,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 180
+  },
+  "channel=3,facing=south,px=0,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 180
+  },
+  "channel=3,facing=south,px=1,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 180
+  },
+  "channel=3,facing=south,px=1,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 180
+  },
+  "channel=3,facing=south,px=2,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 180
+  },
+  "channel=3,facing=south,px=2,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 180
+  },
+  "channel=3,facing=south,px=3,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 180
+  },
+  "channel=3,facing=south,px=3,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 180
+  },
+  "channel=3,facing=west,px=0,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 270
+  },
+  "channel=3,facing=west,px=0,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 270
+  },
+  "channel=3,facing=west,px=1,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 270
+  },
+  "channel=3,facing=west,px=1,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 270
+  },
+  "channel=3,facing=west,px=2,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 270
+  },
+  "channel=3,facing=west,px=2,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 270
+  },
+  "channel=3,facing=west,px=3,py=0": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 270
+  },
+  "channel=3,facing=west,px=3,py=1": {
+   "model": "flugzeugmod:block/led/off",
+   "y": 270
+  }
+ }
+}

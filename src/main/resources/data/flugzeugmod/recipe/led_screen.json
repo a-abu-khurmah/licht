@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "RLR",
+    "III"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "R": "minecraft:redstone",
+    "L": "minecraft:glowstone",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "flugzeugmod:led_screen",
+    "count": 1
+  }
+}

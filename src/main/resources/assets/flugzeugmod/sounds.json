@@ -1,0 +1,66 @@
+{
+  "engine_propeller": {
+    "subtitle": "subtitles.flugzeugmod.engine_propeller",
+    "sounds": [
+      {
+        "name": "flugzeugmod:engine_propeller"
+      }
+    ]
+  },
+  "engine_jet": {
+    "subtitle": "subtitles.flugzeugmod.engine_jet",
+    "sounds": [
+      {
+        "name": "flugzeugmod:engine_jet"
+      }
+    ]
+  },
+  "crash": {
+    "subtitle": "subtitles.flugzeugmod.crash",
+    "sounds": [
+      {
+        "name": "flugzeugmod:crash"
+      }
+    ]
+  },
+  "stall_warning": {
+    "subtitle": "subtitles.flugzeugmod.stall_warning",
+    "sounds": [
+      {
+        "name": "flugzeugmod:stall_warning"
+      }
+    ]
+  },
+  "refuel": {
+    "subtitle": "subtitles.flugzeugmod.refuel",
+    "sounds": [
+      {
+        "name": "flugzeugmod:refuel"
+      }
+    ]
+  },
+  "engine_car": {
+    "subtitle": "subtitles.flugzeugmod.engine_car",
+    "sounds": [
+      {
+        "name": "flugzeugmod:engine_car"
+      }
+    ]
+  },
+  "horn": {
+    "subtitle": "subtitles.flugzeugmod.horn",
+    "sounds": [
+      {
+        "name": "flugzeugmod:horn"
+      }
+    ]
+  },
+  "engine_bike": {
+    "subtitle": "subtitles.flugzeugmod.engine_bike",
+    "sounds": [
+      {
+        "name": "flugzeugmod:engine_bike"
+      }
+    ]
+  }
+}

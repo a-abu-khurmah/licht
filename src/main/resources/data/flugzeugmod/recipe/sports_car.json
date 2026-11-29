@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "IEI",
+    "T T"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "I": "minecraft:iron_block",
+    "E": "flugzeugmod:engine",
+    "T": "flugzeugmod:tire"
+  },
+  "result": {
+    "id": "flugzeugmod:sports_car",
+    "count": 1
+  }
+}

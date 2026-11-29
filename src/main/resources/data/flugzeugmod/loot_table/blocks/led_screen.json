@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "flugzeugmod:led_screen"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "flugzeugmod:led_screen",
+          "properties": {
+            "px": "0",
+            "py": "0"
+          }
+        }
+      ]
+    }
+  ]
+}
