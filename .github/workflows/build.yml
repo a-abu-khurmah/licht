@@ -1,0 +1,34 @@
+name: Mod bauen
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Projektordner suchen
+        run: |
+          FILE=$(find . -name gradlew -type f | head -1)
+          if [ -z "$FILE" ]; then
+            echo "::error::Die Datei gradlew fehlt im Repository. Bitte gradlew, gradlew.bat und den Ordner gradle hochladen."
+            exit 1
+          fi
+          echo "DIR=$(dirname "$FILE")" >> "$GITHUB_ENV"
+          echo "Projekt gefunden in: $(dirname "$FILE")"
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Bauen
+        working-directory: ${{ env.DIR }}
+        run: |
+          chmod +x gradlew
+          ./gradlew build
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: flugzeugmod
+          path: ${{ env.DIR }}/build/libs/
